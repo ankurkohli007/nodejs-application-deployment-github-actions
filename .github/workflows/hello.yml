@@ -1,0 +1,19 @@
+name: Hello
+
+on:
+  push:
+  workflow_dispatch:   # adds a manual "Run workflow" button
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say hello
+        run: echo "Hello from GitHub Actions"
+
+      - name: Show runner info
+        run: |
+          uname -a
+          node --version
+          docker --version
+          ls -la    # empty, because we haven't checked out the code
