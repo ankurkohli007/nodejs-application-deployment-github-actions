@@ -1,18 +1,12 @@
 {
-  "name": "github-action",
+  "name": "my-app",
   "version": "1.0.0",
-  "main": "index.js",
   "type": "module",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "test": "node --test"
   },
-  "author": "",
-  "license": "ISC",
-  "description": "",
   "dependencies": {
-    "express": "^5.3.0"
-  },
-  "devDependencies": {
-    "@types/express": "^5.0.6"
+    "express": "^4.21.0"
   }
 }

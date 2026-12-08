@@ -6,7 +6,8 @@ WORKDIR /app
 
 COPY package*.json ./
 # copy package.json and package-lock.json to the working directory, which are used to install dependencies. here also used layer caching to avoid re-installing dependencies if package.json has not changed.
-RUN npm install
+# RUN npm install
+RUN npm ci --omit=dev
 # install dependencies defined in package.json using npm.
 
 COPY . .
